@@ -1,0 +1,8 @@
+[
+  "test_len_xe.py::test_200_lan_ngau_nhien",
+  "test_len_xe.py::test_cung_gio_ve_ung_dung_truoc",
+  "test_len_xe.py::test_khong_sua_dau_vao",
+  "test_len_xe.py::test_kich_ban_cua_de",
+  "test_len_xe.py::test_mot_nguon_rong",
+  "test_len_xe.py::test_quay_con_lai_sau_cung"
+]
